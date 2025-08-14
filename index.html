@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tomas - Godoy Cruz</title>
+  <style>
+    :root{--bg:#f4f7fb;--card:#ffffff;--accent:#0b64b3;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);margin:0;color:#111}
+    .container{max-width:900px;margin:40px auto;padding:24px}
+    .card{background:var(--card);border-radius:14px;box-shadow:0 6px 20px rgba(16,24,40,0.08);padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    header img{width:110px;height:110px;object-fit:contain;border-radius:10px}
+    h1{margin:0;font-size:28px}
+    .subtitle{color:var(--muted);margin-top:6px}
+    .bio{margin-top:18px;line-height:1.6}
+    .info{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .pill{background:#eef6ff;color:var(--accent);padding:8px 12px;border-radius:999px;font-weight:600}
+    footer{margin-top:22px;color:var(--muted);font-size:14px}
+    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}header img{width:86px;height:86px}}
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_del_Club_Deportivo_Godoy_Cruz_Antonio_Tomba.svg" alt="Escudo Godoy Cruz">
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <!-- Escudo tomado de Wikimedia Commons. Reemplaza la URL si prefieres otra imagen -->
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_del_Club_Deportivo_Godoy_Cruz_Antonio_Tomba.svg" alt="Escudo Godoy Cruz">
+        <div>
+          <h1>Hola — soy Tomás</h1>
+          <div class="subtitle">Estudio Ingeniería en Sistemas — apasionado por la programación y la tecnología</div>
+        </div>
+      </header>
+
+      <section class="bio">
+        <p>Bienvenido a mi página personal. Me llamo Tomás y actualmente curso Ingeniería en Sistemas. Me interesa el desarrollo de software, las bases de datos, los sistemas operativos y aprender nuevas herramientas para resolver problemas reales.</p>
+
+        <div class="info">
+          <div class="pill">Carrera: Ingeniería en Sistemas</div>
+          <div class="pill">Ciudad: Mendoza</div>
+          <div class="pill">Aficiones: fútbol, programación, electrónica</div>
+        </div>
+
+        <p style="margin-top:14px">Soy hincha de Godoy Cruz — por eso incluí el escudo arriba. Si querés que agregue más secciones (currículum, proyectos, contacto) decime y lo diseño.</p>
+      </section>
+
+      <footer>
+        Página generada con HTML y CSS simples — podés guardar este archivo como <code>index.html</code> y abrirlo en tu navegador.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
