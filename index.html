@@ -1,55 +1,21 @@
 <!doctype html>
-<html lang="es">
+<html>
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Tomas - Godoy Cruz</title>
-  <style>
-    :root{--bg:#f4f7fb;--card:#ffffff;--accent:#0b64b3;--muted:#6b7280}
-    *{box-sizing:border-box}
-    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);margin:0;color:#111}
-    .container{max-width:900px;margin:40px auto;padding:24px}
-    .card{background:var(--card);border-radius:14px;box-shadow:0 6px 20px rgba(16,24,40,0.08);padding:28px}
-    header{display:flex;gap:20px;align-items:center}
-    header img{width:110px;height:110px;object-fit:contain;border-radius:10px}
-    h1{margin:0;font-size:28px}
-    .subtitle{color:var(--muted);margin-top:6px}
-    .bio{margin-top:18px;line-height:1.6}
-    .info{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
-    .pill{background:#eef6ff;color:var(--accent);padding:8px 12px;border-radius:999px;font-weight:600}
-    footer{margin-top:22px;color:var(--muted);font-size:14px}
-    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}header img{width:86px;height:86px}}
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_del_Club_Deportivo_Godoy_Cruz_Antonio_Tomba.svg" alt="Escudo Godoy Cruz">
-  </style>
+    <title>Mi Primera Página</title>
 </head>
 <body>
-  <div class="container">
-    <div class="card">
-      <header>
-        <!-- Escudo tomado de Wikimedia Commons. Reemplaza la URL si prefieres otra imagen -->
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_del_Club_Deportivo_Godoy_Cruz_Antonio_Tomba.svg" alt="Escudo Godoy Cruz">
-        <div>
-          <h1>Hola — soy Tomás</h1>
-          <div class="subtitle">Estudio Ingeniería en Sistemas — apasionado por la programación y la tecnología</div>
-        </div>
-      </header>
+     <h1>Hola, soy Tomás</h1>
+     <h2>Estudiante de Ingeniería en Sistemas</h2>
+     <p>Me gusta aprender nuevas tecnologías, programar y crear proyectos que mezclen creatividad con lógica.</p>
 
-      <section class="bio">
-        <p>Bienvenido a mi página personal. Me llamo Tomás y actualmente curso Ingeniería en Sistemas. Me interesa el desarrollo de software, las bases de datos, los sistemas operativos y aprender nuevas herramientas para resolver problemas reales.</p>
-
-        <div class="info">
-          <div class="pill">Carrera: Ingeniería en Sistemas</div>
-          <div class="pill">Ciudad: Mendoza</div>
-          <div class="pill">Aficiones: fútbol, programación, electrónica</div>
-        </div>
-
-        <p style="margin-top:14px">Soy hincha de Godoy Cruz — por eso incluí el escudo arriba. Si querés que agregue más secciones (currículum, proyectos, contacto) decime y lo diseño.</p>
-      </section>
-
-      <footer>
-        Página generada con HTML y CSS simples — podés guardar este archivo como <code>index.html</code> y abrirlo en tu navegador.
-      </footer>
-    </div>
-  </div>
+     <h3>Mis hobbies favoritos:</h3>
+      <ul>
+        <li>Jugar al fútbol</li>
+        <li>Escuchar música</li>
+        <li>Programar proyectos personales</li> 
+      </ul>
+      <img src="data:image/png;base64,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" width="100">
+      <h3>Mi sitio web favorito es:</h3>
+      <a href="https://x.com/home">Twitter</a>
 </body>
 </html>
